@@ -1,0 +1,16 @@
+[
+  "profile_pic",
+  "nums_len_username",
+  "fullname_words",
+  "nums_len_fullname",
+  "name_eq_username",
+  "description_length",
+  "external_url",
+  "private",
+  "posts",
+  "followers",
+  "following",
+  "following_over_followers",
+  "is_empty_bio",
+  "username_digits_high"
+]
